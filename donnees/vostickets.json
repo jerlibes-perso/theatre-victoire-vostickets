@@ -1,0 +1,3378 @@
+{
+    "format": 1,
+    "genere": "2026-12-19T14:51:45+00:00",
+    "requetes": 205,
+    "erreurs": 0,
+    "catalogue": {
+        "18397": "Bon cadeau - Coupe de champagne offerte",
+        "35838": "ABONNEMENTS 3 OU 6 SPECTACLES",
+        "25309": "Coffret Sensationnel",
+        "25315": "Coffret 5 ou 10 places",
+        "34611": "TOC TOC",
+        "34472": "CE SOIR OU JAMAIS",
+        "34452": "MELUSINE ET LA MAGIE DE NOEL",
+        "34471": "FLEMME",
+        "34448": "MAGIC FONZY",
+        "34447": "SOUS INFLUENCE",
+        "35511": "BLONDIE ET ROMAIN",
+        "34429": "LE GRAND SOIR",
+        "34444": "APRES LA PLUIE",
+        "34428": "AMANTS A MI TEMPS",
+        "36600": "LES SECRETS MAGIQUES DE PAPI LEON",
+        "23474": "LES HOMMES SONT DES FEMMES COMME LES AUTRES",
+        "33766": "LE RADEAU DE LA MEDUSE",
+        "36293": "HAPPY HOUR de DANIEL CAMUS",
+        "25206": "MARCEL ENTRE EN SCENE",
+        "32861": "MELUSINE FAIT SON CIRQUE EN BALLONS",
+        "34626": "TIGER ROSE - BOOGIE, BLUES AND ROOTS",
+        "33657": "LE TICKET GAGNANT",
+        "36596": "HYPNOXPERIENCE : L'AMOUR EN TRANSE",
+        "34446": "WAZOU",
+        "30719": "CRIC CRACK",
+        "36438": "NOUVEAU SPECTACLE de KARIM GHARBI",
+        "36603": "LA VIE DEVANT SOI"
+    },
+    "fiches": {
+        "18397": {
+            "spc": 18397,
+            "titre": "Bon cadeau - Coupe de champagne offerte",
+            "dates": [
+                "2028-06-30 20:00"
+            ],
+            "places": {
+                "2028-06-30 20:00": 72
+            },
+            "tarifs": [
+                {
+                    "lib": "TARIF CARTE CADEAU",
+                    "prix": 26,
+                    "com": "Bon cartonné envoyé chez vous par courrier à présenter IMPERATIVEMENT le jour du spectacle . Valable un an à partir de la date d'achat - Ne pas se fier à la date citée plus haut"
+                }
+            ],
+            "rpr": {
+                "2028-06-30 20:00": 101171
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/18397/desc/20261204001049465.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/18397/images/20260711124055805.webp",
+            "tarifs_dates": []
+        },
+        "35838": {
+            "spc": 35838,
+            "titre": "ABONNEMENTS 3 OU 6 SPECTACLES",
+            "dates": [
+                "2028-12-30 20:30"
+            ],
+            "places": {
+                "2028-12-30 20:30": 2988
+            },
+            "tarifs": [
+                {
+                    "lib": "ABONNEMENT NOMINATIF 6 SPECTACLES",
+                    "prix": 86,
+                    "com": "6 spectacles au choix , abonnment valable 1 an sur les spectacles produits par le théatre Victoire sauf 24 et 31 decembre"
+                },
+                {
+                    "lib": "ABONNEMENT NOMINATIF 3 SPECTACLES",
+                    "prix": 50,
+                    "com": "3 spectacles au choix , abonnement valable 1 an sur les spectacles produits par le théâtre Victoire sauf 24 et 31 decembre"
+                }
+            ],
+            "rpr": {
+                "2028-12-30 20:30": 191561
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/35838/desc/20260908123921032.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/35838/images/20260903112053205.webp",
+            "tarifs_dates": []
+        },
+        "25309": {
+            "spc": 25309,
+            "titre": "Coffret Sensationnel",
+            "dates": [
+                "2028-08-21 20:30"
+            ],
+            "places": {
+                "2028-08-21 20:30": 2944
+            },
+            "tarifs": [
+                {
+                    "lib": "COFFRET SENSATIONNEL",
+                    "prix": 68,
+                    "com": "Bon cartonné envoyé chez vous par courrier à présenter IMPERATIVEMENT le jour du spectacle . Valable un an à partir de la date d'achat - Ne pas se fier à la date citée plus haut-"
+                }
+            ],
+            "rpr": {
+                "2028-08-21 20:30": 189493
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/25309/desc/20261204001247424.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/25309/images/20260804123936506.webp",
+            "tarifs_dates": []
+        },
+        "25315": {
+            "spc": 25315,
+            "titre": "Coffret&nbsp; 5 ou 10 places",
+            "dates": [
+                "2026-12-30 20:00"
+            ],
+            "places": {
+                "2026-12-30 20:00": 406
+            },
+            "tarifs": [
+                {
+                    "lib": "COFFRET 5 PLACES",
+                    "prix": 87,
+                    "com": "Envoyé chez vous. Valable un an à partir de la date d'achat"
+                },
+                {
+                    "lib": "COFFRET 10 PLACES",
+                    "prix": 162,
+                    "com": "Envoyé chez vous. Valable un an à partir de la date d'achat"
+                }
+            ],
+            "rpr": {
+                "2026-12-30 20:00": 112225
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/25315/desc/20261204001344350.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/25315/images/20260922115825529.webp",
+            "tarifs_dates": []
+        },
+        "34611": {
+            "spc": 34611,
+            "titre": "TOC TOC",
+            "dates": [
+                "2026-12-19 19:00",
+                "2026-12-24 20:30",
+                "2026-12-26 19:00",
+                "2026-12-27 15:00",
+                "2026-12-31 17:00",
+                "2027-01-01 20:30",
+                "2027-01-02 19:00"
+            ],
+            "places": {
+                "2026-12-19 19:00": 25,
+                "2026-12-24 20:30": 12,
+                "2026-12-26 19:00": 19,
+                "2026-12-27 15:00": 25,
+                "2026-12-31 17:00": 25,
+                "2027-01-01 20:30": 14,
+                "2027-01-02 19:00": 17
+            },
+            "tarifs": [
+                {
+                    "lib": "PLACE + PLANCHE",
+                    "prix": 40,
+                    "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                },
+                {
+                    "lib": "PLEIN TARIF",
+                    "prix": 25,
+                    "com": ""
+                },
+                {
+                    "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                },
+                {
+                    "lib": "RETRAIT COFFRET SENSATIONNEL DEJA REGLE",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                },
+                {
+                    "lib": "TARIF GROUPE",
+                    "prix": 22,
+                    "com": "à partir de 4 personnes"
+                },
+                {
+                    "lib": "TARIF REDUIT - PMR, DEMANDEURS D'EMPLOI, SENIORS -",
+                    "prix": 20,
+                    "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                }
+            ],
+            "rpr": {
+                "2026-12-19 19:00": 184552,
+                "2026-12-24 20:30": 184553,
+                "2026-12-26 19:00": 184554,
+                "2026-12-27 15:00": 184555,
+                "2026-12-31 17:00": 184556,
+                "2027-01-01 20:30": 184557,
+                "2027-01-02 19:00": 184558
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34611/desc/20261119104505892.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34611/images/20260626113349527.webp",
+            "tarifs_dates": {
+                "2026-12-19 19:00": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 40,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 25,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "RETRAIT COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 22,
+                        "com": "à partir de 4 personnes"
+                    },
+                    {
+                        "lib": "TARIF REDUIT - PMR, DEMANDEURS D'EMPLOI, SENIORS -",
+                        "prix": 20,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2026-12-24 20:30": [
+                    {
+                        "lib": "TARIF REVEILLON",
+                        "prix": 36,
+                        "com": "1 PLACE + 1 VERRE DE VIN à prendre avant le spectacle"
+                    }
+                ],
+                "2026-12-26 19:00": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 40,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 25,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "RETRAIT COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 22,
+                        "com": "à partir de 4 personnes"
+                    },
+                    {
+                        "lib": "TARIF REDUIT - PMR, DEMANDEURS D'EMPLOI, SENIORS -",
+                        "prix": 20,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2026-12-27 15:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 25,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 22,
+                        "com": "à partir de 4 personnes"
+                    },
+                    {
+                        "lib": "TARIF REDUIT - PMR, DEMANDEURS D'EMPLOI, SENIORS -",
+                        "prix": 20,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2026-12-31 17:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 25,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 22,
+                        "com": "à partir de 4 personnes"
+                    },
+                    {
+                        "lib": "TARIF REDUIT - PMR, DEMANDEURS D'EMPLOI, SENIORS -",
+                        "prix": 20,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-01-01 20:30": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 40,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 25,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "RETRAIT COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 22,
+                        "com": "à partir de 4 personnes"
+                    },
+                    {
+                        "lib": "TARIF REDUIT - PMR, DEMANDEURS D'EMPLOI, SENIORS -",
+                        "prix": 20,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-01-02 19:00": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 40,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 25,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "RETRAIT COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 22,
+                        "com": "à partir de 4 personnes"
+                    },
+                    {
+                        "lib": "TARIF REDUIT - PMR, DEMANDEURS D'EMPLOI, SENIORS -",
+                        "prix": 20,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ]
+            }
+        },
+        "34472": {
+            "spc": 34472,
+            "titre": "CE SOIR OU JAMAIS",
+            "dates": [
+                "2026-12-19 21:00",
+                "2026-12-31 19:00",
+                "2026-12-31 21:00",
+                "2027-01-02 21:00",
+                "2027-01-09 21:00",
+                "2027-01-15 20:30",
+                "2027-01-28 20:30",
+                "2027-02-06 20:30",
+                "2027-02-19 20:30",
+                "2027-02-27 19:00",
+                "2027-03-12 20:30",
+                "2027-04-16 21:00",
+                "2027-05-28 20:30"
+            ],
+            "places": {
+                "2026-12-19 21:00": 13,
+                "2026-12-31 19:00": 15,
+                "2026-12-31 21:00": 20,
+                "2027-01-02 21:00": 26,
+                "2027-01-09 21:00": 21,
+                "2027-01-15 20:30": 21,
+                "2027-01-28 20:30": 25,
+                "2027-02-06 20:30": 25,
+                "2027-02-19 20:30": 25,
+                "2027-02-27 19:00": 13,
+                "2027-03-12 20:30": 25,
+                "2027-04-16 21:00": 25,
+                "2027-05-28 20:30": 25
+            },
+            "tarifs": [
+                {
+                    "lib": "PLACE + PLANCHE",
+                    "prix": 38,
+                    "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                },
+                {
+                    "lib": "PLEIN TARIF",
+                    "prix": 23,
+                    "com": ""
+                },
+                {
+                    "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                },
+                {
+                    "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                },
+                {
+                    "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                    "prix": 17,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIF REDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 6",
+                    "prix": 19,
+                    "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                }
+            ],
+            "rpr": {
+                "2026-12-19 21:00": 184091,
+                "2026-12-31 19:00": 184092,
+                "2026-12-31 21:00": 184093,
+                "2027-01-02 21:00": 184094,
+                "2027-01-09 21:00": 184095,
+                "2027-01-15 20:30": 202199,
+                "2027-01-28 20:30": 202200,
+                "2027-02-06 20:30": 202201,
+                "2027-02-19 20:30": 202202,
+                "2027-02-27 19:00": 202203,
+                "2027-03-12 20:30": 202204,
+                "2027-04-16 21:00": 202206,
+                "2027-05-28 20:30": 202207
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34472/desc/20260626113444559.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34472/images/20260626113445950.webp",
+            "tarifs_dates": {
+                "2026-12-19 21:00": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 6",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2026-12-31 19:00": [
+                    {
+                        "lib": "TARIF REVEILLON",
+                        "prix": 44,
+                        "com": "1 PLACE + 1 COUPE DE CHAMPAGNE à prendre avant le spectacle"
+                    }
+                ],
+                "2026-12-31 21:00": [
+                    {
+                        "lib": "TARIF REVEILLON",
+                        "prix": 44,
+                        "com": "1 PLACE + 1 COUPE DE CHAMPAGNE à prendre avant le spectacle"
+                    }
+                ],
+                "2027-01-02 21:00": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 6",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-01-09 21:00": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 6",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-01-15 20:30": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 6",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-01-28 20:30": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 6",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-02-06 20:30": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 6",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-02-19 20:30": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 6",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-02-27 19:00": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 6",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-03-12 20:30": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 6",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-04-16 21:00": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 6",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ]
+            }
+        },
+        "34452": {
+            "spc": 34452,
+            "titre": "MELUSINE ET LA MAGIE DE NOEL",
+            "dates": [
+                "2026-12-21 15:00",
+                "2026-12-24 11:00",
+                "2026-12-27 11:00",
+                "2026-12-30 11:00"
+            ],
+            "places": {
+                "2026-12-21 15:00": 11,
+                "2026-12-24 11:00": 18,
+                "2026-12-27 11:00": 25,
+                "2026-12-30 11:00": 22
+            },
+            "tarifs": [
+                {
+                    "lib": "PLEIN TARIF",
+                    "prix": 11,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIF ENFANT",
+                    "prix": 9,
+                    "com": ""
+                }
+            ],
+            "rpr": {
+                "2026-12-21 15:00": 184019,
+                "2026-12-24 11:00": 184020,
+                "2026-12-27 11:00": 184021,
+                "2026-12-30 11:00": 184022
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34452/desc/20260626114445053.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34452/images/20260626114446585.webp",
+            "tarifs_dates": {
+                "2026-12-21 15:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF ENFANT",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ],
+                "2026-12-24 11:00": [
+                    {
+                        "lib": "FORMULE UNE PLACE + UN ATELIER MAQUILLAGE + GOUTER",
+                        "prix": 31,
+                        "com": ""
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ],
+                "2026-12-27 11:00": [
+                    {
+                        "lib": "FORMULE UNE PLACE + UN ATELIER MAQUILLAGE + GOUTER",
+                        "prix": 31,
+                        "com": ""
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ],
+                "2026-12-30 11:00": [
+                    {
+                        "lib": "FORMULE UNE PLACE + UN ATELIER MAQUILLAGE + GOUTER",
+                        "prix": 31,
+                        "com": ""
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ]
+            }
+        },
+        "34471": {
+            "spc": 34471,
+            "titre": "FLEMME",
+            "dates": [
+                "2026-12-21 20:30",
+                "2026-12-23 16:00",
+                "2026-12-26 16:00",
+                "2026-12-28 20:30",
+                "2026-12-29 16:00",
+                "2026-12-30 16:00",
+                "2027-01-02 16:00",
+                "2027-01-20 16:00",
+                "2027-01-23 16:00",
+                "2027-01-30 19:00",
+                "2027-02-13 16:00",
+                "2027-02-17 16:00",
+                "2027-02-18 16:00",
+                "2027-02-20 16:00",
+                "2027-02-24 16:00",
+                "2027-02-25 16:00",
+                "2027-02-27 16:00",
+                "2027-03-13 16:00",
+                "2027-03-17 16:00",
+                "2027-03-27 16:00",
+                "2027-03-31 16:00",
+                "2027-04-10 16:00",
+                "2027-04-14 16:00",
+                "2027-04-15 16:00",
+                "2027-04-17 16:00",
+                "2027-04-19 16:00"
+            ],
+            "places": {
+                "2026-12-21 20:30": 0,
+                "2026-12-23 16:00": 0,
+                "2026-12-26 16:00": 0,
+                "2026-12-28 20:30": 8,
+                "2026-12-29 16:00": 0,
+                "2026-12-30 16:00": 1,
+                "2027-01-02 16:00": 12,
+                "2027-01-20 16:00": 0,
+                "2027-01-23 16:00": 22,
+                "2027-01-30 19:00": 21,
+                "2027-02-13 16:00": 21,
+                "2027-02-17 16:00": 23,
+                "2027-02-18 16:00": 25,
+                "2027-02-20 16:00": 17,
+                "2027-02-24 16:00": 25,
+                "2027-02-25 16:00": 18,
+                "2027-02-27 16:00": 25,
+                "2027-03-13 16:00": 25,
+                "2027-03-17 16:00": 25,
+                "2027-03-27 16:00": 25,
+                "2027-03-31 16:00": 25,
+                "2027-04-10 16:00": 25,
+                "2027-04-14 16:00": 25,
+                "2027-04-15 16:00": 25,
+                "2027-04-17 16:00": 25,
+                "2027-04-19 16:00": 25
+            },
+            "tarifs": [
+                {
+                    "lib": "PLEIN TARIF",
+                    "prix": 23,
+                    "com": ""
+                },
+                {
+                    "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                },
+                {
+                    "lib": "TARIF GROUPE A 4 PERSONNES",
+                    "prix": 17,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIF REDUIT",
+                    "prix": 19,
+                    "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                }
+            ],
+            "rpr": {
+                "2026-12-21 20:30": 200544,
+                "2026-12-23 16:00": 184063,
+                "2026-12-26 16:00": 184064,
+                "2026-12-28 20:30": 200545,
+                "2026-12-29 16:00": 200546,
+                "2026-12-30 16:00": 184065,
+                "2027-01-02 16:00": 184066,
+                "2027-01-20 16:00": 202167,
+                "2027-01-23 16:00": 202168,
+                "2027-01-30 19:00": 202169,
+                "2027-02-13 16:00": 202170,
+                "2027-02-17 16:00": 202171,
+                "2027-02-18 16:00": 202172,
+                "2027-02-20 16:00": 202173,
+                "2027-02-24 16:00": 202174,
+                "2027-02-25 16:00": 202175,
+                "2027-02-27 16:00": 202176,
+                "2027-03-13 16:00": 202177,
+                "2027-03-17 16:00": 202178,
+                "2027-03-27 16:00": 202179,
+                "2027-03-31 16:00": 202180,
+                "2027-04-10 16:00": 202181,
+                "2027-04-14 16:00": 202182,
+                "2027-04-15 16:00": 202960,
+                "2027-04-17 16:00": 202183,
+                "2027-04-19 16:00": 202961
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34471/desc/20260626113731989.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34471/images/20260626113733726.webp",
+            "tarifs_dates": {
+                "2026-12-21 20:30": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2026-12-23 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2026-12-26 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2026-12-28 20:30": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2026-12-29 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2026-12-30 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-01-02 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-01-20 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-01-23 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-01-30 19:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-02-13 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-02-17 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-02-18 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-02-20 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-02-24 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-02-25 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-02-27 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-03-13 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-03-17 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-03-27 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-03-31 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-04-10 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-04-14 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-04-15 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-04-17 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ]
+            }
+        },
+        "34448": {
+            "spc": 34448,
+            "titre": "MAGIC FONZY",
+            "dates": [
+                "2026-12-22 15:00",
+                "2026-12-23 11:00",
+                "2026-12-26 11:00",
+                "2026-12-28 15:00",
+                "2026-12-31 11:00",
+                "2027-01-02 11:00"
+            ],
+            "places": {
+                "2026-12-22 15:00": 30,
+                "2026-12-23 11:00": 26,
+                "2026-12-26 11:00": 25,
+                "2026-12-28 15:00": 14,
+                "2026-12-31 11:00": 28,
+                "2027-01-02 11:00": 25
+            },
+            "tarifs": [
+                {
+                    "lib": "PLEIN TARIF",
+                    "prix": 11,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                    "prix": 9,
+                    "com": ""
+                }
+            ],
+            "rpr": {
+                "2026-12-22 15:00": 184010,
+                "2026-12-23 11:00": 184011,
+                "2026-12-26 11:00": 184012,
+                "2026-12-28 15:00": 184013,
+                "2026-12-31 11:00": 184015,
+                "2027-01-02 11:00": 200784
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34448/desc/20261110171858442.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34448/images/20260626114624580.webp",
+            "tarifs_dates": {
+                "2026-12-22 15:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ],
+                "2026-12-23 11:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ],
+                "2026-12-26 11:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ],
+                "2026-12-28 15:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ],
+                "2026-12-31 11:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ],
+                "2027-01-02 11:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ]
+            }
+        },
+        "34447": {
+            "spc": 34447,
+            "titre": "SOUS INFLUENCE",
+            "dates": [
+                "2026-12-22 20:30",
+                "2027-01-16 21:00",
+                "2027-02-23 20:30"
+            ],
+            "places": {
+                "2026-12-22 20:30": 18,
+                "2027-01-16 21:00": 25,
+                "2027-02-23 20:30": 25
+            },
+            "tarifs": [
+                {
+                    "lib": "PLEIN TARIF",
+                    "prix": 23,
+                    "com": ""
+                },
+                {
+                    "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                },
+                {
+                    "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA REGLE",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                },
+                {
+                    "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                    "prix": 17,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIFREDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 60",
+                    "prix": 19,
+                    "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                }
+            ],
+            "rpr": {
+                "2026-12-22 20:30": 184009,
+                "2027-01-16 21:00": 202255,
+                "2027-02-23 20:30": 202256
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34447/desc/20260626114410523.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34447/images/20260626114412145.webp",
+            "tarifs_dates": {
+                "2026-12-22 20:30": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIFREDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 60",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-01-16 21:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIFREDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 60",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-02-23 20:30": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIFREDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 60",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ]
+            }
+        },
+        "35511": {
+            "spc": 35511,
+            "titre": "BLONDIE ET ROMAIN",
+            "dates": [
+                "2026-12-23 20:30",
+                "2027-02-16 20:30",
+                "2027-04-13 20:30"
+            ],
+            "places": {
+                "2026-12-23 20:30": 0,
+                "2027-02-16 20:30": 25,
+                "2027-04-13 20:30": 25
+            },
+            "tarifs": [
+                {
+                    "lib": "PLACE + PLANCHE",
+                    "prix": 38,
+                    "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                },
+                {
+                    "lib": "RESERVATION D'UN BON CADEAU DEJA PAYE",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                },
+                {
+                    "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre asur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                },
+                {
+                    "lib": "TARIF PLEIN",
+                    "prix": 23,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIF REDUIT",
+                    "prix": 19,
+                    "com": "Etudiants , -26 ans , demandeurs d'emploi Seniors, PMR ( sur justificatifs)"
+                }
+            ],
+            "rpr": {
+                "2026-12-23 20:30": 189500,
+                "2027-02-16 20:30": 202194,
+                "2027-04-13 20:30": 202195
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/35511/desc/20260804164245437.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/35511/images/20260804164246088.webp",
+            "tarifs_dates": {
+                "2026-12-23 20:30": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "RESERVATION D'UN BON CADEAU DEJA PAYE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre asur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "TARIF PLEIN",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "Etudiants , -26 ans , demandeurs d'emploi Seniors, PMR ( sur justificatifs)"
+                    }
+                ],
+                "2027-02-16 20:30": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "RESERVATION D'UN BON CADEAU DEJA PAYE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre asur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "TARIF PLEIN",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "Etudiants , -26 ans , demandeurs d'emploi Seniors, PMR ( sur justificatifs)"
+                    }
+                ],
+                "2027-04-13 20:30": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "RESERVATION D'UN BON CADEAU DEJA PAYE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre asur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "TARIF PLEIN",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "Etudiants , -26 ans , demandeurs d'emploi Seniors, PMR ( sur justificatifs)"
+                    }
+                ]
+            }
+        },
+        "34429": {
+            "spc": 34429,
+            "titre": "LE GRAND SOIR",
+            "dates": [
+                "2026-12-26 21:00",
+                "2027-01-08 20:30",
+                "2027-01-30 21:00",
+                "2027-02-12 20:30",
+                "2027-02-27 21:00",
+                "2027-03-26 20:30",
+                "2027-04-17 21:00",
+                "2027-04-22 20:30",
+                "2027-05-22 20:30"
+            ],
+            "places": {
+                "2026-12-26 21:00": 15,
+                "2027-01-08 20:30": 17,
+                "2027-01-30 21:00": 25,
+                "2027-02-12 20:30": 25,
+                "2027-02-27 21:00": 25,
+                "2027-03-26 20:30": 25,
+                "2027-04-17 21:00": 25,
+                "2027-04-22 20:30": 25,
+                "2027-05-22 20:30": 25
+            },
+            "tarifs": [
+                {
+                    "lib": "PLACE + PLANCHE",
+                    "prix": 38,
+                    "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                },
+                {
+                    "lib": "PLEIN TARIF",
+                    "prix": 23,
+                    "com": ""
+                },
+                {
+                    "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                },
+                {
+                    "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                },
+                {
+                    "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                    "prix": 17,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIF REDUIT PMR, SENIORS + 60 ANS, DEMANDEURS D'E",
+                    "prix": 19,
+                    "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                }
+            ],
+            "rpr": {
+                "2026-12-26 21:00": 183973,
+                "2027-01-08 20:30": 183975,
+                "2027-01-30 21:00": 202185,
+                "2027-02-12 20:30": 202186,
+                "2027-02-27 21:00": 202187,
+                "2027-03-26 20:30": 202188,
+                "2027-04-17 21:00": 202189,
+                "2027-04-22 20:30": 202190,
+                "2027-05-22 20:30": 202191
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34429/desc/20260626114016228.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34429/images/20260626114017061.webp",
+            "tarifs_dates": {
+                "2026-12-26 21:00": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, SENIORS + 60 ANS, DEMANDEURS D'E",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-01-08 20:30": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, SENIORS + 60 ANS, DEMANDEURS D'E",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-01-30 21:00": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, SENIORS + 60 ANS, DEMANDEURS D'E",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-02-12 20:30": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, SENIORS + 60 ANS, DEMANDEURS D'E",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-02-27 21:00": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, SENIORS + 60 ANS, DEMANDEURS D'E",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-03-26 20:30": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, SENIORS + 60 ANS, DEMANDEURS D'E",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-04-17 21:00": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, SENIORS + 60 ANS, DEMANDEURS D'E",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ]
+            }
+        },
+        "34444": {
+            "spc": 34444,
+            "titre": "APRES LA PLUIE",
+            "dates": [
+                "2026-12-29 20:30",
+                "2027-02-18 20:30",
+                "2027-03-20 20:30",
+                "2027-04-15 20:30"
+            ],
+            "places": {
+                "2026-12-29 20:30": 25,
+                "2027-02-18 20:30": 19,
+                "2027-03-20 20:30": 25,
+                "2027-04-15 20:30": 25
+            },
+            "tarifs": [
+                {
+                    "lib": "PLACE + PLANCHE",
+                    "prix": 38,
+                    "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                },
+                {
+                    "lib": "PLEIN TARIF",
+                    "prix": 23,
+                    "com": ""
+                },
+                {
+                    "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                },
+                {
+                    "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                },
+                {
+                    "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                    "prix": 17,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIF REDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 6",
+                    "prix": 19,
+                    "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                }
+            ],
+            "rpr": {
+                "2026-12-29 20:30": 193110,
+                "2027-02-18 20:30": 202196,
+                "2027-03-20 20:30": 202197,
+                "2027-04-15 20:30": 202198
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34444/desc/20260626113938166.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34444/images/20260626113939432.webp",
+            "tarifs_dates": {
+                "2026-12-29 20:30": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 6",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-02-18 20:30": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 6",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-03-20 20:30": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 6",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-04-15 20:30": [
+                    {
+                        "lib": "PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 6",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ]
+            }
+        },
+        "34428": {
+            "spc": 34428,
+            "titre": "AMANTS A MI TEMPS",
+            "dates": [
+                "2026-12-30 20:30"
+            ],
+            "places": {
+                "2026-12-30 20:30": 28
+            },
+            "tarifs": [
+                {
+                    "lib": "PLACE +PLANCHE",
+                    "prix": 38,
+                    "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                },
+                {
+                    "lib": "PLEIN TARIF",
+                    "prix": 23,
+                    "com": ""
+                },
+                {
+                    "lib": "RESERVATION D'UN COFFRET SENSATIONNEL",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                },
+                {
+                    "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                },
+                {
+                    "lib": "TARIF GROUPE",
+                    "prix": 17,
+                    "com": "à partir de 4 personnes"
+                },
+                {
+                    "lib": "TARIF REDUIT SENIORS + 60 ANS, DEMANDEURS D'EMPLOI",
+                    "prix": 19,
+                    "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                }
+            ],
+            "rpr": {
+                "2026-12-30 20:30": 186346
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34428/desc/20260626113900689.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34428/images/20260626113902054.webp",
+            "tarifs_dates": {
+                "2026-12-30 20:30": [
+                    {
+                        "lib": "PLACE +PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 17,
+                        "com": "à partir de 4 personnes"
+                    },
+                    {
+                        "lib": "TARIF REDUIT SENIORS + 60 ANS, DEMANDEURS D'EMPLOI",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ]
+            }
+        },
+        "36600": {
+            "spc": 36600,
+            "titre": "LES SECRETS MAGIQUES DE PAPI LEON",
+            "dates": [
+                "2027-01-10 16:00"
+            ],
+            "places": {
+                "2027-01-10 16:00": 11
+            },
+            "tarifs": [
+                {
+                    "lib": "PLEIN TARIF",
+                    "prix": 17,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIF REDUIT",
+                    "prix": 14,
+                    "com": "-26 ans, étudiant, demandeurs d'emploi, PMR, sénior de + de 60 ans (sur justificatif)"
+                }
+            ],
+            "rpr": {
+                "2027-01-10 16:00": 200553
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/36600/desc/20261110155533994.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/36600/images/20261110155101993.webp",
+            "tarifs_dates": {
+                "2027-01-10 16:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 14,
+                        "com": "-26 ans, étudiant, demandeurs d'emploi, PMR, sénior de + de 60 ans (sur justificatif)"
+                    }
+                ]
+            }
+        },
+        "23474": {
+            "spc": 23474,
+            "titre": "LES HOMMES SONT DES FEMMES COMME LES AUTRES",
+            "dates": [
+                "2027-01-16 19:00",
+                "2027-01-29 21:00",
+                "2027-02-05 20:30",
+                "2027-03-13 19:00",
+                "2027-03-27 19:00",
+                "2027-05-15 20:30"
+            ],
+            "places": {
+                "2027-01-16 19:00": 16,
+                "2027-01-29 21:00": 19,
+                "2027-02-05 20:30": 21,
+                "2027-03-13 19:00": 21,
+                "2027-03-27 19:00": 25,
+                "2027-05-15 20:30": 23
+            },
+            "tarifs": [
+                {
+                    "lib": "BON CADEAU DEJA REGLE",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                },
+                {
+                    "lib": "COFFRET SENSATIONNEL DEJA REGLE",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                },
+                {
+                    "lib": "TARIF GROUPE",
+                    "prix": 17,
+                    "com": "A PARTIR DE 4 PERSONNES"
+                },
+                {
+                    "lib": "TARIF NORMAL",
+                    "prix": 23,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIF PLACE + PLANCHE",
+                    "prix": 38,
+                    "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                },
+                {
+                    "lib": "TARIF REDUIT",
+                    "prix": 19,
+                    "com": "-26 ans, étudiant, demandeurs d'emploi, PMR, sénior de + de 60 ans (sur justificatif)"
+                }
+            ],
+            "rpr": {
+                "2027-01-16 19:00": 202239,
+                "2027-01-29 21:00": 202252,
+                "2027-02-05 20:30": 202251,
+                "2027-03-13 19:00": 202250,
+                "2027-03-27 19:00": 202249,
+                "2027-05-15 20:30": 202248
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/23474/desc/20261126142222153.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/23474/images/20261126141716723.webp",
+            "tarifs_dates": {
+                "2027-01-16 19:00": [
+                    {
+                        "lib": "BON CADEAU DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 17,
+                        "com": "A PARTIR DE 4 PERSONNES"
+                    },
+                    {
+                        "lib": "TARIF NORMAL",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, demandeurs d'emploi, PMR, sénior de + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-01-29 21:00": [
+                    {
+                        "lib": "BON CADEAU DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 17,
+                        "com": "A PARTIR DE 4 PERSONNES"
+                    },
+                    {
+                        "lib": "TARIF NORMAL",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, demandeurs d'emploi, PMR, sénior de + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-02-05 20:30": [
+                    {
+                        "lib": "BON CADEAU DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 17,
+                        "com": "A PARTIR DE 4 PERSONNES"
+                    },
+                    {
+                        "lib": "TARIF NORMAL",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, demandeurs d'emploi, PMR, sénior de + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-03-13 19:00": [
+                    {
+                        "lib": "BON CADEAU DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 17,
+                        "com": "A PARTIR DE 4 PERSONNES"
+                    },
+                    {
+                        "lib": "TARIF NORMAL",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, demandeurs d'emploi, PMR, sénior de + de 60 ans (sur justificatif)"
+                    }
+                ],
+                "2027-03-27 19:00": [
+                    {
+                        "lib": "BON CADEAU DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 17,
+                        "com": "A PARTIR DE 4 PERSONNES"
+                    },
+                    {
+                        "lib": "TARIF NORMAL",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF PLACE + PLANCHE",
+                        "prix": 38,
+                        "com": "1 place + 1 planche de charcuterie à partager pour 2"
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 19,
+                        "com": "-26 ans, étudiant, demandeurs d'emploi, PMR, sénior de + de 60 ans (sur justificatif)"
+                    }
+                ]
+            }
+        },
+        "33766": {
+            "spc": 33766,
+            "titre": "LE RADEAU DE LA MEDUSE",
+            "dates": [
+                "2027-01-22 14:30",
+                "2027-01-22 20:30",
+                "2027-01-23 20:30"
+            ],
+            "places": {
+                "2027-01-22 14:30": 23,
+                "2027-01-22 20:30": 19,
+                "2027-01-23 20:30": 19
+            },
+            "tarifs": [
+                {
+                    "lib": "TARIF PLEIN",
+                    "prix": 27,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIF REDUIT",
+                    "prix": 22,
+                    "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                },
+                {
+                    "lib": "TARIF REDUIT BNI + COLLABORATEURS",
+                    "prix": 22,
+                    "com": "UNIQUEMENT BNI et COLLABORATEURS"
+                }
+            ],
+            "rpr": {
+                "2027-01-22 14:30": 192992,
+                "2027-01-22 20:30": 192991,
+                "2027-01-23 20:30": 192990
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/33766/desc/20261217161905344.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/33766/images/20261217161630082.webp",
+            "tarifs_dates": {
+                "2027-01-22 14:30": [
+                    {
+                        "lib": "TARIF PLEIN",
+                        "prix": 27,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 22,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    },
+                    {
+                        "lib": "TARIF REDUIT BNI + COLLABORATEURS",
+                        "prix": 22,
+                        "com": "UNIQUEMENT BNI et COLLABORATEURS"
+                    }
+                ],
+                "2027-01-22 20:30": [
+                    {
+                        "lib": "TARIF PLEIN",
+                        "prix": 27,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 22,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    },
+                    {
+                        "lib": "TARIF REDUIT BNI + COLLABORATEURS",
+                        "prix": 22,
+                        "com": "UNIQUEMENT BNI et COLLABORATEURS"
+                    }
+                ],
+                "2027-01-23 20:30": [
+                    {
+                        "lib": "TARIF PLEIN",
+                        "prix": 27,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 22,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    },
+                    {
+                        "lib": "TARIF REDUIT BNI + COLLABORATEURS",
+                        "prix": 22,
+                        "com": "UNIQUEMENT BNI et COLLABORATEURS"
+                    }
+                ]
+            }
+        },
+        "36293": {
+            "spc": 36293,
+            "titre": "HAPPY HOUR de DANIEL CAMUS",
+            "dates": [
+                "2027-01-29 19:00"
+            ],
+            "places": {
+                "2027-01-29 19:00": 16
+            },
+            "tarifs": [
+                {
+                    "lib": "OFFRE DE NOEL",
+                    "prix": 17,
+                    "com": "places limitées"
+                },
+                {
+                    "lib": "TARIF PLEIN",
+                    "prix": 25,
+                    "com": "placement libre"
+                },
+                {
+                    "lib": "TARIF REDUIT",
+                    "prix": 21,
+                    "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                }
+            ],
+            "rpr": {
+                "2027-01-29 19:00": 193111
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/36293/desc/20260922165333706.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/36293/images/20260922153023835.webp",
+            "tarifs_dates": {
+                "2027-01-29 19:00": [
+                    {
+                        "lib": "OFFRE DE NOEL",
+                        "prix": 17,
+                        "com": "places limitées"
+                    },
+                    {
+                        "lib": "TARIF PLEIN",
+                        "prix": 25,
+                        "com": "placement libre"
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 21,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    }
+                ]
+            }
+        },
+        "25206": {
+            "spc": 25206,
+            "titre": "MARCEL ENTRE EN SCENE",
+            "dates": [
+                "2027-02-16 15:00",
+                "2027-02-19 15:00",
+                "2027-02-23 15:00"
+            ],
+            "places": {
+                "2027-02-16 15:00": 25,
+                "2027-02-19 15:00": 25,
+                "2027-02-23 15:00": 25
+            },
+            "tarifs": [
+                {
+                    "lib": "TARIF GROUPE",
+                    "prix": 9,
+                    "com": "à partie de 10 personnes"
+                },
+                {
+                    "lib": "TARIF PLEIN",
+                    "prix": 11,
+                    "com": "1"
+                }
+            ],
+            "rpr": {
+                "2027-02-16 15:00": 202267,
+                "2027-02-19 15:00": 202268,
+                "2027-02-23 15:00": 202269
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/25206/desc/20261126161739498.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/25206/images/20261126161738603.webp",
+            "tarifs_dates": {
+                "2027-02-16 15:00": [
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 9,
+                        "com": "à partie de 10 personnes"
+                    },
+                    {
+                        "lib": "TARIF PLEIN",
+                        "prix": 11,
+                        "com": "1"
+                    }
+                ],
+                "2027-02-19 15:00": [
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 9,
+                        "com": "à partie de 10 personnes"
+                    },
+                    {
+                        "lib": "TARIF PLEIN",
+                        "prix": 11,
+                        "com": "1"
+                    }
+                ],
+                "2027-02-23 15:00": [
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 9,
+                        "com": "à partie de 10 personnes"
+                    },
+                    {
+                        "lib": "TARIF PLEIN",
+                        "prix": 11,
+                        "com": "1"
+                    }
+                ]
+            }
+        },
+        "32861": {
+            "spc": 32861,
+            "titre": "MELUSINE FAIT SON CIRQUE EN BALLONS",
+            "dates": [
+                "2027-02-17 11:00",
+                "2027-02-20 11:00",
+                "2027-02-24 11:00",
+                "2027-02-26 15:00",
+                "2027-02-27 11:00"
+            ],
+            "places": {
+                "2027-02-17 11:00": 25,
+                "2027-02-20 11:00": 25,
+                "2027-02-24 11:00": 25,
+                "2027-02-26 15:00": 25,
+                "2027-02-27 11:00": 0
+            },
+            "tarifs": [
+                {
+                    "lib": "TARIF ATELIER MAQUILLAGE",
+                    "prix": 31,
+                    "com": "1PLACE +ATELIER MAQUILLAGE + GOUTERS"
+                },
+                {
+                    "lib": "TARIF GROUPE",
+                    "prix": 9,
+                    "com": "à partie de 10 personnes"
+                },
+                {
+                    "lib": "TARIF PLEIN",
+                    "prix": 11,
+                    "com": ""
+                }
+            ],
+            "rpr": {
+                "2027-02-17 11:00": 202290,
+                "2027-02-20 11:00": 202291,
+                "2027-02-24 11:00": 202292,
+                "2027-02-26 15:00": 202293,
+                "2027-02-27 11:00": 202864
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/32861/desc/20261126163318987.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/32861/images/20261126163313603.webp",
+            "tarifs_dates": {
+                "2027-02-17 11:00": [
+                    {
+                        "lib": "TARIF ATELIER MAQUILLAGE",
+                        "prix": 31,
+                        "com": "1PLACE +ATELIER MAQUILLAGE + GOUTERS"
+                    },
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 9,
+                        "com": "à partie de 10 personnes"
+                    },
+                    {
+                        "lib": "TARIF PLEIN",
+                        "prix": 11,
+                        "com": ""
+                    }
+                ],
+                "2027-02-20 11:00": [],
+                "2027-02-24 11:00": [],
+                "2027-02-26 15:00": [],
+                "2027-02-27 11:00": [
+                    {
+                        "lib": "TARIF ATELIER MAQUILLAGE",
+                        "prix": 31,
+                        "com": "1PLACE +ATELIER MAQUILLAGE + GOUTERS"
+                    },
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 9,
+                        "com": "à partie de 10 personnes"
+                    },
+                    {
+                        "lib": "TARIF PLEIN",
+                        "prix": 11,
+                        "com": ""
+                    }
+                ]
+            }
+        },
+        "34626": {
+            "spc": 34626,
+            "titre": "TIGER ROSE - BOOGIE, BLUES AND ROOTS",
+            "dates": [
+                "2027-03-04 20:30"
+            ],
+            "places": {
+                "2027-03-04 20:30": 24
+            },
+            "tarifs": [
+                {
+                    "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                    "prix": 21,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIF NORMAL",
+                    "prix": 26,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIF REDUIT",
+                    "prix": 22,
+                    "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                },
+                {
+                    "lib": "TARIF TABLE RESERVEE + 2 VERRES DE VIN + 2 PLACES",
+                    "prix": 70,
+                    "com": "UN BILLET ACHETE VAUT BIEN POUR DEUX PERSONNES"
+                }
+            ],
+            "rpr": {
+                "2027-03-04 20:30": 184633
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34626/desc/20260630151007071.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34626/images/20260630151007945.webp",
+            "tarifs_dates": {
+                "2027-03-04 20:30": [
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 21,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF NORMAL",
+                        "prix": 26,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 22,
+                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
+                    },
+                    {
+                        "lib": "TARIF TABLE RESERVEE + 2 VERRES DE VIN + 2 PLACES",
+                        "prix": 70,
+                        "com": "UN BILLET ACHETE VAUT BIEN POUR DEUX PERSONNES"
+                    }
+                ]
+            }
+        },
+        "33657": {
+            "spc": 33657,
+            "titre": "LE TICKET GAGNANT",
+            "dates": [
+                "2027-03-07 17:00"
+            ],
+            "places": {
+                "2027-03-07 17:00": 30
+            },
+            "tarifs": [
+                {
+                    "lib": "TARIF PLEIN",
+                    "prix": 23,
+                    "com": ""
+                }
+            ],
+            "rpr": {
+                "2027-03-07 17:00": 176957
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/33657/desc/20260420064942307.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/33657/images/20260420084906603.webp",
+            "tarifs_dates": {
+                "2027-03-07 17:00": [
+                    {
+                        "lib": "TARIF PLEIN",
+                        "prix": 23,
+                        "com": ""
+                    }
+                ]
+            }
+        },
+        "36596": {
+            "spc": 36596,
+            "titre": "HYPNOXPERIENCE : L'AMOUR EN TRANSE",
+            "dates": [
+                "2027-04-09 21:00"
+            ],
+            "places": {
+                "2027-04-09 21:00": 23
+            },
+            "tarifs": [
+                {
+                    "lib": "TARIF PLEIN",
+                    "prix": 19,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIF REDUIT",
+                    "prix": 17,
+                    "com": "-26 ans, étudiant, demandeurs d'emploi, PMR, sénior de + de 60 ans (sur justificatif)"
+                }
+            ],
+            "rpr": {
+                "2027-04-09 21:00": 200530
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/36596/desc/20261110154350629.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/36596/images/20261110110830551.webp",
+            "tarifs_dates": {
+                "2027-04-09 21:00": [
+                    {
+                        "lib": "TARIF PLEIN",
+                        "prix": 19,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT",
+                        "prix": 17,
+                        "com": "-26 ans, étudiant, demandeurs d'emploi, PMR, sénior de + de 60 ans (sur justificatif)"
+                    }
+                ]
+            }
+        },
+        "34446": {
+            "spc": 34446,
+            "titre": "WAZOU",
+            "dates": [
+                "2027-04-13 15:00",
+                "2027-04-16 15:00",
+                "2027-04-20 15:00",
+                "2027-04-24 11:00"
+            ],
+            "places": {
+                "2027-04-13 15:00": 25,
+                "2027-04-16 15:00": 25,
+                "2027-04-20 15:00": 25,
+                "2027-04-24 11:00": 25
+            },
+            "tarifs": [
+                {
+                    "lib": "TARIF GROUPE",
+                    "prix": 9,
+                    "com": "à partie de 10 personnes"
+                },
+                {
+                    "lib": "TARIF PLEIN",
+                    "prix": 11,
+                    "com": ""
+                }
+            ],
+            "rpr": {
+                "2027-04-13 15:00": 202259,
+                "2027-04-16 15:00": 202260,
+                "2027-04-20 15:00": 202261,
+                "2027-04-24 11:00": 202962
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34446/desc/20260707141121406.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34446/images/20260626114749011.webp",
+            "tarifs_dates": {
+                "2027-04-13 15:00": [
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 9,
+                        "com": "à partie de 10 personnes"
+                    },
+                    {
+                        "lib": "TARIF PLEIN",
+                        "prix": 11,
+                        "com": ""
+                    }
+                ],
+                "2027-04-16 15:00": [
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 9,
+                        "com": "à partie de 10 personnes"
+                    },
+                    {
+                        "lib": "TARIF PLEIN",
+                        "prix": 11,
+                        "com": ""
+                    }
+                ]
+            }
+        },
+        "30719": {
+            "spc": 30719,
+            "titre": "CRIC CRACK",
+            "dates": [
+                "2027-04-14 11:00",
+                "2027-04-21 11:00"
+            ],
+            "places": {
+                "2027-04-14 11:00": 25,
+                "2027-04-21 11:00": 25
+            },
+            "tarifs": [
+                {
+                    "lib": "TARIF GROUPE",
+                    "prix": 9,
+                    "com": "à partie de 10 personnes"
+                },
+                {
+                    "lib": "TARIF MAQUILLAGE",
+                    "prix": 31,
+                    "com": "1PLACE +ATELIER MAQUILLAGE + GOUTERS"
+                },
+                {
+                    "lib": "TARIF PLEIN",
+                    "prix": 11,
+                    "com": ""
+                }
+            ],
+            "rpr": {
+                "2027-04-14 11:00": 202258,
+                "2027-04-21 11:00": 202257
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/30719/desc/20261126160237014.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/30719/images/20261126142951291.webp",
+            "tarifs_dates": {
+                "2027-04-14 11:00": [
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 9,
+                        "com": "à partie de 10 personnes"
+                    },
+                    {
+                        "lib": "TARIF MAQUILLAGE",
+                        "prix": 31,
+                        "com": "1PLACE +ATELIER MAQUILLAGE + GOUTERS"
+                    },
+                    {
+                        "lib": "TARIF PLEIN",
+                        "prix": 11,
+                        "com": ""
+                    }
+                ]
+            }
+        },
+        "36438": {
+            "spc": 36438,
+            "titre": "NOUVEAU SPECTACLE&nbsp; de KARIM GHARBI",
+            "dates": [
+                "2027-04-23 20:30"
+            ],
+            "places": {
+                "2027-04-23 20:30": 25
+            },
+            "tarifs": [
+                {
+                    "lib": "TARIF NORMAL",
+                    "prix": 40,
+                    "com": ""
+                }
+            ],
+            "rpr": {
+                "2027-04-23 20:30": 195521
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/36438/desc/20261008163818748.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/36438/images/20261008163819937.webp",
+            "tarifs_dates": []
+        },
+        "36603": {
+            "spc": 36603,
+            "titre": "LA VIE DEVANT SOI",
+            "dates": [
+                "2027-05-05 20:00",
+                "2027-05-06 20:00",
+                "2027-05-07 20:00"
+            ],
+            "places": {
+                "2027-05-05 20:00": 25,
+                "2027-05-06 20:00": 25,
+                "2027-05-07 20:00": 25
+            },
+            "tarifs": [
+                {
+                    "lib": "TARIF NORMAL",
+                    "prix": 25,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIF REDUIT",
+                    "prix": 20,
+                    "com": "-26 ans, étudiant, demandeurs d'emploi, PMR, sénior de + de 60 ans (sur justificatif)"
+                }
+            ],
+            "rpr": {
+                "2027-05-05 20:00": 200559,
+                "2027-05-06 20:00": 200558,
+                "2027-05-07 20:00": 200557
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/36603/desc/20261110162938277.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/36603/images/20261110162939151.webp",
+            "tarifs_dates": []
+        }
+    }
+}
