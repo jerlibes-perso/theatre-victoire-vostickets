@@ -1,0 +1,35 @@
+name: Releve VosTickets
+
+on:
+  schedule:
+    # 6h47 et 16h17, heure de Paris en hiver (UTC + 1)
+    - cron: '47 5 * * *'
+    - cron: '17 15 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'relais/**'
+      - '.github/workflows/vostickets.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: releve
+  cancel-in-progress: false
+
+jobs:
+  releve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lecture de VosTickets
+        run: php relais/relais.php donnees/vostickets.json 120
+      - name: Publication du releve
+        run: |
+          git config user.name "Influa relais"
+          git config user.email "alert@influa.com"
+          git add donnees/vostickets.json
+          git commit -m "Releve VosTickets $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          git push
