@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "genere": "2026-12-21T13:40:44+00:00",
+    "genere": "2026-12-21T22:44:08+00:00",
     "requetes": 201,
     "erreurs": 0,
     "catalogue": {
@@ -8,9 +8,9 @@
         "35838": "ABONNEMENTS 3 OU 6 SPECTACLES",
         "25309": "Coffret Sensationnel",
         "25315": "Coffret 5 ou 10 places",
-        "34471": "FLEMME",
         "34448": "MAGIC FONZY",
         "34447": "SOUS INFLUENCE",
+        "34471": "FLEMME",
         "35511": "BLONDIE ET ROMAIN",
         "34452": "MELUSINE ET LA MAGIE DE NOEL",
         "34611": "TOC TOC",
@@ -40,7 +40,7 @@
                 "2028-06-30 20:00"
             ],
             "places": {
-                "2028-06-30 20:00": 62
+                "2028-06-30 20:00": 57
             },
             "tarifs": [
                 {
@@ -63,7 +63,7 @@
                 "2028-12-30 20:30"
             ],
             "places": {
-                "2028-12-30 20:30": 2987
+                "2028-12-30 20:30": 2986
             },
             "tarifs": [
                 {
@@ -91,7 +91,7 @@
                 "2028-08-21 20:30"
             ],
             "places": {
-                "2028-08-21 20:30": 2938
+                "2028-08-21 20:30": 2934
             },
             "tarifs": [
                 {
@@ -114,7 +114,7 @@
                 "2026-12-30 20:00"
             ],
             "places": {
-                "2026-12-30 20:00": 402
+                "2026-12-30 20:00": 400
             },
             "tarifs": [
                 {
@@ -135,11 +135,257 @@
             "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/25315/images/20260922115825529.webp",
             "tarifs_dates": []
         },
+        "34448": {
+            "spc": 34448,
+            "titre": "MAGIC FONZY",
+            "dates": [
+                "2026-12-22 15:00",
+                "2026-12-23 11:00",
+                "2026-12-26 11:00",
+                "2026-12-28 15:00",
+                "2026-12-31 11:00",
+                "2027-01-02 11:00"
+            ],
+            "places": {
+                "2026-12-22 15:00": 20,
+                "2026-12-23 11:00": 24,
+                "2026-12-26 11:00": 23,
+                "2026-12-28 15:00": 15,
+                "2026-12-31 11:00": 25,
+                "2027-01-02 11:00": 21
+            },
+            "tarifs": [
+                {
+                    "lib": "PLEIN TARIF",
+                    "prix": 11,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                    "prix": 9,
+                    "com": ""
+                }
+            ],
+            "rpr": {
+                "2026-12-22 15:00": 184010,
+                "2026-12-23 11:00": 184011,
+                "2026-12-26 11:00": 184012,
+                "2026-12-28 15:00": 184013,
+                "2026-12-31 11:00": 184015,
+                "2027-01-02 11:00": 200784
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34448/desc/20261110171858442.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34448/images/20260626114624580.webp",
+            "tarifs_dates": {
+                "2026-12-22 15:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ],
+                "2026-12-23 11:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ],
+                "2026-12-26 11:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ],
+                "2026-12-28 15:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ],
+                "2026-12-31 11:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ],
+                "2027-01-02 11:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ]
+            }
+        },
+        "34447": {
+            "spc": 34447,
+            "titre": "SOUS INFLUENCE",
+            "dates": [
+                "2026-12-22 20:30",
+                "2027-01-16 21:00",
+                "2027-02-23 20:30"
+            ],
+            "places": {
+                "2026-12-22 20:30": 13,
+                "2027-01-16 21:00": 23,
+                "2027-02-23 20:30": 25
+            },
+            "tarifs": [
+                {
+                    "lib": "PLEIN TARIF",
+                    "prix": 23,
+                    "com": ""
+                },
+                {
+                    "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                },
+                {
+                    "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA REGLE",
+                    "prix": 0,
+                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                },
+                {
+                    "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                    "prix": 17,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIFREDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 60",
+                    "prix": 19,
+                    "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                }
+            ],
+            "rpr": {
+                "2026-12-22 20:30": 184009,
+                "2027-01-16 21:00": 202255,
+                "2027-02-23 20:30": 202256
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34447/desc/20260626114410523.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34447/images/20260626114412145.webp",
+            "tarifs_dates": {
+                "2026-12-22 20:30": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIFREDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 60",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-01-16 21:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIFREDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 60",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ],
+                "2027-02-23 20:30": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 23,
+                        "com": ""
+                    },
+                    {
+                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
+                    },
+                    {
+                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA REGLE",
+                        "prix": 0,
+                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
+                    },
+                    {
+                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
+                        "prix": 17,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIFREDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 60",
+                        "prix": 19,
+                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
+                    }
+                ]
+            }
+        },
         "34471": {
             "spc": 34471,
             "titre": "FLEMME",
             "dates": [
-                "2026-12-21 20:30",
                 "2026-12-23 16:00",
                 "2026-12-26 16:00",
                 "2026-12-28 20:30",
@@ -167,20 +413,19 @@
                 "2027-04-19 16:00"
             ],
             "places": {
-                "2026-12-21 20:30": 0,
                 "2026-12-23 16:00": 0,
                 "2026-12-26 16:00": 0,
-                "2026-12-28 20:30": 1,
+                "2026-12-28 20:30": 0,
                 "2026-12-29 16:00": 3,
                 "2026-12-30 16:00": 1,
                 "2027-01-02 16:00": 4,
-                "2027-01-20 16:00": 0,
-                "2027-01-23 16:00": 18,
+                "2027-01-20 16:00": 25,
+                "2027-01-23 16:00": 12,
                 "2027-01-30 19:00": 21,
-                "2027-02-13 16:00": 21,
+                "2027-02-13 16:00": 19,
                 "2027-02-17 16:00": 23,
                 "2027-02-18 16:00": 25,
-                "2027-02-20 16:00": 17,
+                "2027-02-20 16:00": 14,
                 "2027-02-24 16:00": 25,
                 "2027-02-25 16:00": 18,
                 "2027-02-27 16:00": 25,
@@ -217,7 +462,6 @@
                 }
             ],
             "rpr": {
-                "2026-12-21 20:30": 200544,
                 "2026-12-23 16:00": 184063,
                 "2026-12-26 16:00": 184064,
                 "2026-12-28 20:30": 200545,
@@ -247,28 +491,6 @@
             "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34471/desc/20260626113731989.html",
             "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34471/images/20260626113733726.webp",
             "tarifs_dates": {
-                "2026-12-21 20:30": [
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 23,
-                        "com": ""
-                    },
-                    {
-                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA ACHETE",
-                        "prix": 0,
-                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
-                    },
-                    {
-                        "lib": "TARIF GROUPE A 4 PERSONNES",
-                        "prix": 17,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIF REDUIT",
-                        "prix": 19,
-                        "com": "-26 ans, étudiant, PMR, séniorde + de 60 ans (sur justificatif)"
-                    }
-                ],
                 "2026-12-23 16:00": [
                     {
                         "lib": "PLEIN TARIF",
@@ -821,253 +1043,6 @@
                 ]
             }
         },
-        "34448": {
-            "spc": 34448,
-            "titre": "MAGIC FONZY",
-            "dates": [
-                "2026-12-22 15:00",
-                "2026-12-23 11:00",
-                "2026-12-26 11:00",
-                "2026-12-28 15:00",
-                "2026-12-31 11:00",
-                "2027-01-02 11:00"
-            ],
-            "places": {
-                "2026-12-22 15:00": 12,
-                "2026-12-23 11:00": 24,
-                "2026-12-26 11:00": 23,
-                "2026-12-28 15:00": 18,
-                "2026-12-31 11:00": 28,
-                "2027-01-02 11:00": 21
-            },
-            "tarifs": [
-                {
-                    "lib": "PLEIN TARIF",
-                    "prix": 11,
-                    "com": ""
-                },
-                {
-                    "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                    "prix": 9,
-                    "com": ""
-                }
-            ],
-            "rpr": {
-                "2026-12-22 15:00": 184010,
-                "2026-12-23 11:00": 184011,
-                "2026-12-26 11:00": 184012,
-                "2026-12-28 15:00": 184013,
-                "2026-12-31 11:00": 184015,
-                "2027-01-02 11:00": 200784
-            },
-            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34448/desc/20261110171858442.html",
-            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34448/images/20260626114624580.webp",
-            "tarifs_dates": {
-                "2026-12-22 15:00": [
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 11,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                        "prix": 9,
-                        "com": ""
-                    }
-                ],
-                "2026-12-23 11:00": [
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 11,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                        "prix": 9,
-                        "com": ""
-                    }
-                ],
-                "2026-12-26 11:00": [
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 11,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                        "prix": 9,
-                        "com": ""
-                    }
-                ],
-                "2026-12-28 15:00": [
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 11,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                        "prix": 9,
-                        "com": ""
-                    }
-                ],
-                "2026-12-31 11:00": [
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 11,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                        "prix": 9,
-                        "com": ""
-                    }
-                ],
-                "2027-01-02 11:00": [
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 11,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                        "prix": 9,
-                        "com": ""
-                    }
-                ]
-            }
-        },
-        "34447": {
-            "spc": 34447,
-            "titre": "SOUS INFLUENCE",
-            "dates": [
-                "2026-12-22 20:30",
-                "2027-01-16 21:00",
-                "2027-02-23 20:30"
-            ],
-            "places": {
-                "2026-12-22 20:30": 13,
-                "2027-01-16 21:00": 23,
-                "2027-02-23 20:30": 25
-            },
-            "tarifs": [
-                {
-                    "lib": "PLEIN TARIF",
-                    "prix": 23,
-                    "com": ""
-                },
-                {
-                    "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
-                    "prix": 0,
-                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
-                },
-                {
-                    "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA REGLE",
-                    "prix": 0,
-                    "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
-                },
-                {
-                    "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
-                    "prix": 17,
-                    "com": ""
-                },
-                {
-                    "lib": "TARIFREDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 60",
-                    "prix": 19,
-                    "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
-                }
-            ],
-            "rpr": {
-                "2026-12-22 20:30": 184009,
-                "2027-01-16 21:00": 202255,
-                "2027-02-23 20:30": 202256
-            },
-            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34447/desc/20260626114410523.html",
-            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34447/images/20260626114412145.webp",
-            "tarifs_dates": {
-                "2026-12-22 20:30": [
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 23,
-                        "com": ""
-                    },
-                    {
-                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
-                        "prix": 0,
-                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
-                    },
-                    {
-                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA REGLE",
-                        "prix": 0,
-                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
-                    },
-                    {
-                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
-                        "prix": 17,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIFREDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 60",
-                        "prix": 19,
-                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
-                    }
-                ],
-                "2027-01-16 21:00": [
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 23,
-                        "com": ""
-                    },
-                    {
-                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
-                        "prix": 0,
-                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
-                    },
-                    {
-                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA REGLE",
-                        "prix": 0,
-                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
-                    },
-                    {
-                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
-                        "prix": 17,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIFREDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 60",
-                        "prix": 19,
-                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
-                    }
-                ],
-                "2027-02-23 20:30": [
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 23,
-                        "com": ""
-                    },
-                    {
-                        "lib": "RESERVATION D'UN COFFRET SENSATIONNEL DEJA REGLE",
-                        "prix": 0,
-                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, merci de cliquer sur 2 pour 1 coffret"
-                    },
-                    {
-                        "lib": "RESERVATION NON PAYANTE VIA UN BON DEJA REGLE",
-                        "prix": 0,
-                        "com": "ATTENTION accés au théâtre IMPERATIVEMENT sur présentation du bon cartonné reçu par courrier,dans le cas contraire l'accés sera REFUSE, bon cadeau,abonnement,ou invitation gagnée"
-                    },
-                    {
-                        "lib": "TARIF GROUPE A PARTIR DE 4 PERSONNES",
-                        "prix": 17,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIFREDUIT PMR, DEMANDEURS D'EMPLOI, SENIORS + 60",
-                        "prix": 19,
-                        "com": "SUR JUSTIFICATIF A PRESENTER A L'ENTREE DU THEATRE"
-                    }
-                ]
-            }
-        },
         "35511": {
             "spc": 35511,
             "titre": "BLONDIE ET ROMAIN",
@@ -1209,8 +1184,8 @@
             ],
             "places": {
                 "2026-12-24 11:00": 14,
-                "2026-12-27 11:00": 20,
-                "2026-12-30 11:00": 19
+                "2026-12-27 11:00": 10,
+                "2026-12-30 11:00": 15
             },
             "tarifs": [
                 {
@@ -1302,7 +1277,7 @@
                 "2027-01-02 19:00"
             ],
             "places": {
-                "2026-12-24 20:30": 16,
+                "2026-12-24 20:30": 12,
                 "2026-12-26 19:00": 19,
                 "2026-12-27 15:00": 20,
                 "2026-12-31 17:00": 23,
@@ -1784,7 +1759,7 @@
             ],
             "places": {
                 "2026-12-29 20:30": 24,
-                "2027-02-18 20:30": 19,
+                "2027-02-18 20:30": 17,
                 "2027-03-20 20:30": 23,
                 "2027-04-15 20:30": 25
             },
@@ -1966,7 +1941,7 @@
                 "2026-12-30 20:30"
             ],
             "places": {
-                "2026-12-30 20:30": 28
+                "2026-12-30 20:30": 26
             },
             "tarifs": [
                 {
@@ -2058,8 +2033,8 @@
                 "2027-05-28 20:30"
             ],
             "places": {
-                "2026-12-31 19:00": 25,
-                "2026-12-31 21:00": 18,
+                "2026-12-31 19:00": 23,
+                "2026-12-31 21:00": 13,
                 "2027-01-02 21:00": 26,
                 "2027-01-09 21:00": 19,
                 "2027-01-15 20:30": 21,
@@ -2457,7 +2432,7 @@
                 "2027-02-05 20:30": 21,
                 "2027-03-13 19:00": 21,
                 "2027-03-27 19:00": 25,
-                "2027-05-15 20:30": 21
+                "2027-05-15 20:30": 23
             },
             "tarifs": [
                 {
@@ -3142,6 +3117,18 @@
                     }
                 ],
                 "2027-04-16 15:00": [
+                    {
+                        "lib": "TARIF GROUPE",
+                        "prix": 9,
+                        "com": "à partie de 10 personnes"
+                    },
+                    {
+                        "lib": "TARIF PLEIN",
+                        "prix": 11,
+                        "com": ""
+                    }
+                ],
+                "2027-04-20 15:00": [
                     {
                         "lib": "TARIF GROUPE",
                         "prix": 9,
