@@ -1,18 +1,18 @@
 {
     "format": 1,
-    "genere": "2026-12-22T20:56:41+00:00",
-    "requetes": 199,
+    "genere": "2026-12-23T12:48:58+00:00",
+    "requetes": 197,
     "erreurs": 0,
     "catalogue": {
         "18397": "Bon cadeau - Coupe de champagne offerte",
         "35838": "ABONNEMENTS 3 OU 6 SPECTACLES",
         "25309": "Coffret Sensationnel",
         "25315": "Coffret 5 ou 10 places",
-        "34448": "MAGIC FONZY",
         "34471": "FLEMME",
         "35511": "BLONDIE ET ROMAIN",
         "34452": "MELUSINE ET LA MAGIE DE NOEL",
         "34611": "TOC TOC",
+        "34448": "MAGIC FONZY",
         "34429": "LE GRAND SOIR",
         "34444": "APRES LA PLUIE",
         "34428": "AMANTS A MI TEMPS",
@@ -40,7 +40,7 @@
                 "2028-06-30 20:00"
             ],
             "places": {
-                "2028-06-30 20:00": 55
+                "2028-06-30 20:00": 51
             },
             "tarifs": [
                 {
@@ -91,7 +91,7 @@
                 "2028-08-21 20:30"
             ],
             "places": {
-                "2028-08-21 20:30": 2928
+                "2028-08-21 20:30": 2926
             },
             "tarifs": [
                 {
@@ -135,107 +135,6 @@
             "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/25315/images/20260922115825529.webp",
             "tarifs_dates": []
         },
-        "34448": {
-            "spc": 34448,
-            "titre": "MAGIC FONZY",
-            "dates": [
-                "2026-12-23 11:00",
-                "2026-12-26 11:00",
-                "2026-12-28 15:00",
-                "2026-12-31 11:00",
-                "2027-01-02 11:00"
-            ],
-            "places": {
-                "2026-12-23 11:00": 17,
-                "2026-12-26 11:00": 23,
-                "2026-12-28 15:00": 18,
-                "2026-12-31 11:00": 25,
-                "2027-01-02 11:00": 21
-            },
-            "tarifs": [
-                {
-                    "lib": "PLEIN TARIF",
-                    "prix": 11,
-                    "com": ""
-                },
-                {
-                    "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                    "prix": 9,
-                    "com": ""
-                }
-            ],
-            "rpr": {
-                "2026-12-23 11:00": 184011,
-                "2026-12-26 11:00": 184012,
-                "2026-12-28 15:00": 184013,
-                "2026-12-31 11:00": 184015,
-                "2027-01-02 11:00": 200784
-            },
-            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34448/desc/20261110171858442.html",
-            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34448/images/20260626114624580.webp",
-            "tarifs_dates": {
-                "2026-12-23 11:00": [
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 11,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                        "prix": 9,
-                        "com": ""
-                    }
-                ],
-                "2026-12-26 11:00": [
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 11,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                        "prix": 9,
-                        "com": ""
-                    }
-                ],
-                "2026-12-28 15:00": [
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 11,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                        "prix": 9,
-                        "com": ""
-                    }
-                ],
-                "2026-12-31 11:00": [
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 11,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                        "prix": 9,
-                        "com": ""
-                    }
-                ],
-                "2027-01-02 11:00": [
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 11,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                        "prix": 9,
-                        "com": ""
-                    }
-                ]
-            }
-        },
         "34471": {
             "spc": 34471,
             "titre": "FLEMME",
@@ -274,7 +173,7 @@
                 "2026-12-30 16:00": 1,
                 "2027-01-02 16:00": 0,
                 "2027-01-20 16:00": 25,
-                "2027-01-23 16:00": 8,
+                "2027-01-23 16:00": 18,
                 "2027-01-30 19:00": 18,
                 "2027-02-13 16:00": 19,
                 "2027-02-17 16:00": 23,
@@ -282,7 +181,7 @@
                 "2027-02-20 16:00": 14,
                 "2027-02-24 16:00": 25,
                 "2027-02-25 16:00": 18,
-                "2027-02-27 16:00": 25,
+                "2027-02-27 16:00": 20,
                 "2027-03-13 16:00": 21,
                 "2027-03-17 16:00": 25,
                 "2027-03-27 16:00": 25,
@@ -1131,8 +1030,8 @@
                 "2027-01-02 19:00"
             ],
             "places": {
-                "2026-12-24 20:30": 25,
-                "2026-12-26 19:00": 25,
+                "2026-12-24 20:30": 23,
+                "2026-12-26 19:00": 22,
                 "2026-12-27 15:00": 18,
                 "2026-12-31 17:00": 21,
                 "2027-01-01 20:30": 18,
@@ -1305,6 +1204,92 @@
                 ]
             }
         },
+        "34448": {
+            "spc": 34448,
+            "titre": "MAGIC FONZY",
+            "dates": [
+                "2026-12-26 11:00",
+                "2026-12-28 15:00",
+                "2026-12-31 11:00",
+                "2027-01-02 11:00"
+            ],
+            "places": {
+                "2026-12-26 11:00": 23,
+                "2026-12-28 15:00": 16,
+                "2026-12-31 11:00": 20,
+                "2027-01-02 11:00": 21
+            },
+            "tarifs": [
+                {
+                    "lib": "PLEIN TARIF",
+                    "prix": 11,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                    "prix": 9,
+                    "com": ""
+                }
+            ],
+            "rpr": {
+                "2026-12-26 11:00": 184012,
+                "2026-12-28 15:00": 184013,
+                "2026-12-31 11:00": 184015,
+                "2027-01-02 11:00": 200784
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34448/desc/20261110171858442.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34448/images/20260626114624580.webp",
+            "tarifs_dates": {
+                "2026-12-26 11:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ],
+                "2026-12-28 15:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ],
+                "2026-12-31 11:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ],
+                "2027-01-02 11:00": [
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ]
+            }
+        },
         "34429": {
             "spc": 34429,
             "titre": "LE GRAND SOIR",
@@ -1320,12 +1305,12 @@
                 "2027-05-22 20:30"
             ],
             "places": {
-                "2026-12-26 21:00": 5,
+                "2026-12-26 21:00": 25,
                 "2027-01-08 20:30": 16,
                 "2027-01-30 21:00": 25,
                 "2027-02-12 20:30": 23,
                 "2027-02-27 21:00": 25,
-                "2027-03-26 20:30": 25,
+                "2027-03-26 20:30": 23,
                 "2027-04-17 21:00": 25,
                 "2027-04-22 20:30": 25,
                 "2027-05-22 20:30": 21
@@ -1614,7 +1599,7 @@
             "places": {
                 "2026-12-29 20:30": 24,
                 "2027-02-18 20:30": 17,
-                "2027-03-20 20:30": 21,
+                "2027-03-20 20:30": 23,
                 "2027-04-15 20:30": 25
             },
             "tarifs": [
@@ -2282,7 +2267,7 @@
             ],
             "places": {
                 "2027-01-16 19:00": 12,
-                "2027-01-29 21:00": 15,
+                "2027-01-29 21:00": 12,
                 "2027-02-05 20:30": 21,
                 "2027-03-13 19:00": 17,
                 "2027-03-27 19:00": 25,
