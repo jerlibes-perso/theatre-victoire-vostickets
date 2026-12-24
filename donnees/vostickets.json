@@ -1,18 +1,18 @@
 {
     "format": 1,
-    "genere": "2026-12-23T20:45:32+00:00",
-    "requetes": 195,
+    "genere": "2026-12-24T12:54:52+00:00",
+    "requetes": 193,
     "erreurs": 0,
     "catalogue": {
         "18397": "Bon cadeau - Coupe de champagne offerte",
         "35838": "ABONNEMENTS 3 OU 6 SPECTACLES",
         "25309": "Coffret Sensationnel",
         "25315": "Coffret 5 ou 10 places",
-        "34452": "MELUSINE ET LA MAGIE DE NOEL",
         "34611": "TOC TOC",
         "34448": "MAGIC FONZY",
         "34471": "FLEMME",
         "34429": "LE GRAND SOIR",
+        "34452": "MELUSINE ET LA MAGIE DE NOEL",
         "34444": "APRES LA PLUIE",
         "34428": "AMANTS A MI TEMPS",
         "34472": "CE SOIR OU JAMAIS",
@@ -40,7 +40,7 @@
                 "2028-06-30 20:00"
             ],
             "places": {
-                "2028-06-30 20:00": 35
+                "2028-06-30 20:00": 27
             },
             "tarifs": [
                 {
@@ -63,7 +63,7 @@
                 "2028-12-30 20:30"
             ],
             "places": {
-                "2028-12-30 20:30": 2984
+                "2028-12-30 20:30": 2982
             },
             "tarifs": [
                 {
@@ -91,7 +91,7 @@
                 "2028-08-21 20:30"
             ],
             "places": {
-                "2028-08-21 20:30": 2925
+                "2028-08-21 20:30": 2924
             },
             "tarifs": [
                 {
@@ -135,97 +135,6 @@
             "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/25315/images/20260922115825529.webp",
             "tarifs_dates": []
         },
-        "34452": {
-            "spc": 34452,
-            "titre": "MELUSINE ET LA MAGIE DE NOEL",
-            "dates": [
-                "2026-12-24 11:00",
-                "2026-12-27 11:00",
-                "2026-12-30 11:00"
-            ],
-            "places": {
-                "2026-12-24 11:00": 14,
-                "2026-12-27 11:00": 16,
-                "2026-12-30 11:00": 15
-            },
-            "tarifs": [
-                {
-                    "lib": "FORMULE UNE PLACE + UN ATELIER MAQUILLAGE + GOUTER",
-                    "prix": 31,
-                    "com": ""
-                },
-                {
-                    "lib": "PLEIN TARIF",
-                    "prix": 11,
-                    "com": ""
-                },
-                {
-                    "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                    "prix": 9,
-                    "com": ""
-                }
-            ],
-            "rpr": {
-                "2026-12-24 11:00": 184020,
-                "2026-12-27 11:00": 184021,
-                "2026-12-30 11:00": 184022
-            },
-            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34452/desc/20260626114445053.html",
-            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34452/images/20260626114446585.webp",
-            "tarifs_dates": {
-                "2026-12-24 11:00": [
-                    {
-                        "lib": "FORMULE UNE PLACE + UN ATELIER MAQUILLAGE + GOUTER",
-                        "prix": 31,
-                        "com": ""
-                    },
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 11,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                        "prix": 9,
-                        "com": ""
-                    }
-                ],
-                "2026-12-27 11:00": [
-                    {
-                        "lib": "FORMULE UNE PLACE + UN ATELIER MAQUILLAGE + GOUTER",
-                        "prix": 31,
-                        "com": ""
-                    },
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 11,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                        "prix": 9,
-                        "com": ""
-                    }
-                ],
-                "2026-12-30 11:00": [
-                    {
-                        "lib": "FORMULE UNE PLACE + UN ATELIER MAQUILLAGE + GOUTER",
-                        "prix": 31,
-                        "com": ""
-                    },
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 11,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                        "prix": 9,
-                        "com": ""
-                    }
-                ]
-            }
-        },
         "34611": {
             "spc": 34611,
             "titre": "TOC TOC",
@@ -238,12 +147,12 @@
                 "2027-01-02 19:00"
             ],
             "places": {
-                "2026-12-24 20:30": 19,
-                "2026-12-26 19:00": 22,
+                "2026-12-24 20:30": 10,
+                "2026-12-26 19:00": 20,
                 "2026-12-27 15:00": 18,
                 "2026-12-31 17:00": 21,
                 "2027-01-01 20:30": 18,
-                "2027-01-02 19:00": 21
+                "2027-01-02 19:00": 23
             },
             "tarifs": [
                 {
@@ -539,7 +448,7 @@
                 "2027-02-13 16:00": 19,
                 "2027-02-17 16:00": 23,
                 "2027-02-18 16:00": 25,
-                "2027-02-20 16:00": 14,
+                "2027-02-20 16:00": 12,
                 "2027-02-24 16:00": 25,
                 "2027-02-25 16:00": 18,
                 "2027-02-27 16:00": 20,
@@ -1151,9 +1060,9 @@
             "places": {
                 "2026-12-26 21:00": 25,
                 "2027-01-08 20:30": 25,
-                "2027-01-30 21:00": 25,
+                "2027-01-30 21:00": 21,
                 "2027-02-12 20:30": 23,
-                "2027-02-27 21:00": 25,
+                "2027-02-27 21:00": 23,
                 "2027-03-26 20:30": 23,
                 "2027-04-17 21:00": 25,
                 "2027-04-22 20:30": 25,
@@ -1463,6 +1372,77 @@
                 ]
             }
         },
+        "34452": {
+            "spc": 34452,
+            "titre": "MELUSINE ET LA MAGIE DE NOEL",
+            "dates": [
+                "2026-12-27 11:00",
+                "2026-12-30 11:00"
+            ],
+            "places": {
+                "2026-12-27 11:00": 12,
+                "2026-12-30 11:00": 15
+            },
+            "tarifs": [
+                {
+                    "lib": "FORMULE UNE PLACE + UN ATELIER MAQUILLAGE + GOUTER",
+                    "prix": 31,
+                    "com": ""
+                },
+                {
+                    "lib": "PLEIN TARIF",
+                    "prix": 11,
+                    "com": ""
+                },
+                {
+                    "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                    "prix": 9,
+                    "com": ""
+                }
+            ],
+            "rpr": {
+                "2026-12-27 11:00": 184021,
+                "2026-12-30 11:00": 184022
+            },
+            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34452/desc/20260626114445053.html",
+            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34452/images/20260626114446585.webp",
+            "tarifs_dates": {
+                "2026-12-27 11:00": [
+                    {
+                        "lib": "FORMULE UNE PLACE + UN ATELIER MAQUILLAGE + GOUTER",
+                        "prix": 31,
+                        "com": ""
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ],
+                "2026-12-30 11:00": [
+                    {
+                        "lib": "FORMULE UNE PLACE + UN ATELIER MAQUILLAGE + GOUTER",
+                        "prix": 31,
+                        "com": ""
+                    },
+                    {
+                        "lib": "PLEIN TARIF",
+                        "prix": 11,
+                        "com": ""
+                    },
+                    {
+                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
+                        "prix": 9,
+                        "com": ""
+                    }
+                ]
+            }
+        },
         "34444": {
             "spc": 34444,
             "titre": "APRES LA PLUIE",
@@ -1474,7 +1454,7 @@
             ],
             "places": {
                 "2026-12-29 20:30": 24,
-                "2027-02-18 20:30": 17,
+                "2027-02-18 20:30": 15,
                 "2027-03-20 20:30": 21,
                 "2027-04-15 20:30": 25
             },
@@ -2142,7 +2122,7 @@
                 "2027-05-15 20:30"
             ],
             "places": {
-                "2027-01-16 19:00": 10,
+                "2027-01-16 19:00": 23,
                 "2027-01-29 21:00": 25,
                 "2027-02-05 20:30": 21,
                 "2027-03-13 19:00": 16,
