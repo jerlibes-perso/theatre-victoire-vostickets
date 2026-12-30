@@ -1,14 +1,13 @@
 {
     "format": 1,
-    "genere": "2026-12-29T21:56:11+00:00",
-    "requetes": 197,
+    "genere": "2026-12-30T13:17:34+00:00",
+    "requetes": 195,
     "erreurs": 0,
     "catalogue": {
         "18397": "Bon cadeau - Coupe de champagne offerte",
         "35838": "ABONNEMENTS 3 OU 6 SPECTACLES",
         "25309": "Coffret Sensationnel",
         "25315": "Coffret 5 ou 10 places",
-        "34452": "MELUSINE ET LA MAGIE DE NOEL",
         "34471": "FLEMME",
         "34428": "AMANTS A MI TEMPS",
         "34448": "MAGIC FONZY",
@@ -92,7 +91,7 @@
                 "2028-08-21 20:30"
             ],
             "places": {
-                "2028-08-21 20:30": 2910
+                "2028-08-21 20:30": 2909
             },
             "tarifs": [
                 {
@@ -135,57 +134,6 @@
             "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/25315/desc/20261204001344350.html",
             "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/25315/images/20260922115825529.webp",
             "tarifs_dates": []
-        },
-        "34452": {
-            "spc": 34452,
-            "titre": "MELUSINE ET LA MAGIE DE NOEL",
-            "dates": [
-                "2026-12-30 11:00"
-            ],
-            "places": {
-                "2026-12-30 11:00": 5
-            },
-            "tarifs": [
-                {
-                    "lib": "FORMULE UNE PLACE + UN ATELIER MAQUILLAGE + GOUTER",
-                    "prix": 31,
-                    "com": ""
-                },
-                {
-                    "lib": "PLEIN TARIF",
-                    "prix": 11,
-                    "com": ""
-                },
-                {
-                    "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                    "prix": 9,
-                    "com": ""
-                }
-            ],
-            "rpr": {
-                "2026-12-30 11:00": 184022
-            },
-            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34452/desc/20260626114445053.html",
-            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34452/images/20260626114446585.webp",
-            "tarifs_dates": {
-                "2026-12-30 11:00": [
-                    {
-                        "lib": "FORMULE UNE PLACE + UN ATELIER MAQUILLAGE + GOUTER",
-                        "prix": 31,
-                        "com": ""
-                    },
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 11,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                        "prix": 9,
-                        "com": ""
-                    }
-                ]
-            }
         },
         "34471": {
             "spc": 34471,
@@ -837,7 +785,7 @@
                 "2027-01-02 11:00"
             ],
             "places": {
-                "2026-12-31 11:00": 12,
+                "2026-12-31 11:00": 17,
                 "2027-01-02 11:00": 25
             },
             "tarifs": [
@@ -896,7 +844,7 @@
             "places": {
                 "2026-12-31 17:00": 5,
                 "2027-01-01 20:30": 15,
-                "2027-01-02 19:00": 16
+                "2027-01-02 19:00": 13
             },
             "tarifs": [
                 {
@@ -1034,8 +982,8 @@
                 "2027-05-28 20:30"
             ],
             "places": {
-                "2026-12-31 19:00": 13,
-                "2026-12-31 21:00": 13,
+                "2026-12-31 19:00": 21,
+                "2026-12-31 21:00": 18,
                 "2027-01-02 21:00": 17,
                 "2027-01-09 21:00": 23,
                 "2027-01-15 20:30": 16,
@@ -1977,7 +1925,7 @@
                 "2027-02-23 20:30"
             ],
             "places": {
-                "2027-01-16 21:00": 23,
+                "2027-01-16 21:00": 21,
                 "2027-02-23 20:30": 25
             },
             "tarifs": [
