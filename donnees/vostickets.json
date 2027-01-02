@@ -1,13 +1,12 @@
 {
     "format": 1,
-    "genere": "2027-01-01T21:47:12+00:00",
-    "requetes": 179,
+    "genere": "2027-01-02T12:44:55+00:00",
+    "requetes": 177,
     "erreurs": 0,
     "catalogue": {
         "18397": "Bon cadeau - Coupe de champagne offerte",
         "35838": "ABONNEMENTS 3 OU 6 SPECTACLES",
         "25309": "Coffret Sensationnel",
-        "34448": "MAGIC FONZY",
         "34471": "FLEMME",
         "34611": "TOC TOC",
         "34472": "CE SOIR OU JAMAIS",
@@ -61,7 +60,7 @@
                 "2028-12-30 20:30"
             ],
             "places": {
-                "2028-12-30 20:30": 2976
+                "2028-12-30 20:30": 2972
             },
             "tarifs": [
                 {
@@ -105,47 +104,6 @@
             "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/25309/images/20260804123936506.webp",
             "tarifs_dates": []
         },
-        "34448": {
-            "spc": 34448,
-            "titre": "MAGIC FONZY",
-            "dates": [
-                "2027-01-02 11:00"
-            ],
-            "places": {
-                "2027-01-02 11:00": 29
-            },
-            "tarifs": [
-                {
-                    "lib": "PLEIN TARIF",
-                    "prix": 11,
-                    "com": ""
-                },
-                {
-                    "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                    "prix": 9,
-                    "com": ""
-                }
-            ],
-            "rpr": {
-                "2027-01-02 11:00": 200784
-            },
-            "desc_url": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34448/desc/20261110171858442.html",
-            "img": "https://vosbillets-images.s3.eu-west-par.io.cloud.ovh.net/public/site/2103/spectacle/34448/images/20260626114624580.webp",
-            "tarifs_dates": {
-                "2027-01-02 11:00": [
-                    {
-                        "lib": "PLEIN TARIF",
-                        "prix": 11,
-                        "com": ""
-                    },
-                    {
-                        "lib": "TARIF REDUIT A PARTIR DE 10 PERSONNES",
-                        "prix": 9,
-                        "com": ""
-                    }
-                ]
-            }
-        },
         "34471": {
             "spc": 34471,
             "titre": "FLEMME",
@@ -173,9 +131,9 @@
             ],
             "places": {
                 "2027-01-02 16:00": 0,
-                "2027-01-20 16:00": 25,
+                "2027-01-20 16:00": 23,
                 "2027-01-23 16:00": 20,
-                "2027-01-30 19:00": 12,
+                "2027-01-30 19:00": 8,
                 "2027-02-13 16:00": 13,
                 "2027-02-17 16:00": 23,
                 "2027-02-18 16:00": 25,
@@ -779,8 +737,8 @@
                 "2027-05-28 20:30"
             ],
             "places": {
-                "2027-01-02 21:00": 20,
-                "2027-01-09 21:00": 21,
+                "2027-01-02 21:00": 35,
+                "2027-01-09 21:00": 19,
                 "2027-01-15 20:30": 12,
                 "2027-01-28 20:30": 16,
                 "2027-02-06 20:30": 25,
@@ -1478,7 +1436,7 @@
                 "2027-01-16 19:00": 23,
                 "2027-01-29 21:00": 23,
                 "2027-02-05 20:30": 17,
-                "2027-02-13 20:30": 25,
+                "2027-02-13 20:30": 21,
                 "2027-03-13 19:00": 16,
                 "2027-03-27 19:00": 25,
                 "2027-05-15 20:30": 23
